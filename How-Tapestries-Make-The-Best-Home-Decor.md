@@ -1,0 +1,13 @@
+Gone are the days when people were simple and so was their living. Today, home decor has experienced an enormous change and glamour plays a vital role that turned people more fancy and glittery towards their home decor. People want to render a designer touch to their space with advanced table linens, paintings, bedspreads and more.
+
+When it comes to making home more appealing, most house owners are up for beautiful paintings and table spreads. These are two important areas that easily grab attention of visitors. People have a tendency to look at the wall before them, and you can give them a glance of a vintage shabby painting on the wall. On the other hand, you can please your visitors by giving them a beautiful view of embroidered, beaded Indian tapestry. This might make you feel proud.
+
+Tapestries can make beautiful decorations in your home. There are different types of this wall decor such as contemporary, medieval, and European tapestries. The kind of wall art you should use must also correspond with your room's general design theme. You can find various types of this kind of wall hangings at online stores. 
+
+Buy an amazing trippy tapestry and place it in a nice frame and affix on the wall. This would be an eye catching and creative idea. You can also get curtain loops and hang tapestry on rod to reflect the curtain. This will provide a stylish appearance to the wall. Tapestries can be employed as center table spreads that will make the space look more admirable and formal. Place matching cushion covers on the sofa in order to add ice to the cake!
+
+Handmade [trippy tapestry](https://www.trippymandala.com/ultimate-guide-to-mandala-tapestries/) is a wonderful piece of artwork that you can use for wall hanging, wall decor or simply spread across the bed. They are versatile and strong woven pieces that add to the style, texture and sophistication to any plain furnishing. There are many tapestry designs to choose from. For example, you can choose mandala tapestry, elephant tapestry, flower tapestry and many other designs that can be personalized according to your individual taste.
+Choosing the right tapestry:
+Choosing a tapestry is a matter of your taste and the wall size that you have. It's going to your wall and will stay there for a long time so you better make a good decision.
+
+Check out the color of the room where you're going to hang the tapestry and work around that. Your best option is a wall hanging tapestry though but the color and texture play an important role. Relate the color of the room to tapestrie and free space. If you have a big wall, get a wall hanging tapestry and located in the middle of the wall to leave out equal area on both sides of the wall.
